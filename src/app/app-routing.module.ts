@@ -11,6 +11,10 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'leaflet',
+    loadChildren: () => import('./pages/leaflet/leaflet.module').then( m => m.LeafletPageModule)
+  },
 ];
 
 @NgModule({
